@@ -1,0 +1,58 @@
+site_name: Shahid Yousuf (The Rust Henchman)
+site_url: https://sitename.example
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.footer
+  font:
+    text: Merriweather Sans
+    code: JetBrains Mono
+  logo: assets/img/ferris_128x128.png
+  favicon: assets/img/favicon.ico
+  palette:
+    # Dark Mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Dark mode
+      primary: green
+      accent: deep orange
+
+    # Light Mode
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Light mode
+      primary: blue
+      accent: deep orange
+  
+markdown_extensions:
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      linenums: true
+      anchor_linenums: true
+      guess_lang: false
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+      combine_header_slug: true
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/youtube
+      link: https://youtube.com/@james-willett
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/willettjames
+
+copyright: Copyright &copy; 2026 Shahid Yousuf
